@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Palette - Fresh Green -->
+    <color name="primaryColor">#2E7D32</color>
+    <color name="primaryLightColor">#4CAF50</color>
+    <color name="primaryDarkColor">#1B5E20</color>
+    <color name="primarySurfaceColor">#E8F5E9</color>
+
+    <!-- Accent / Secondary -->
+    <color name="accentColor">#FF6F00</color>
+    <color name="accentLightColor">#FFB300</color>
+
+    <!-- Backgrounds -->
+    <color name="backgroundColor">#F5F7F5</color>
+    <color name="surfaceColor">#FFFFFF</color>
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="searchBarBg">#F0F4F0</color>
+
+    <!-- Dark Mode -->
+    <color name="darkBackground">#0F1A0F</color>
+    <color name="darkSurface">#1A2E1A</color>
+    <color name="darkCardBackground">#1E3320</color>
+    <color name="darkSearchBarBg">#1A2E1A</color>
+
+    <!-- Text -->
+    <color name="textPrimary">#1B1F1B</color>
+    <color name="textSecondary">#5C6B5C</color>
+    <color name="textOnPrimary">#FFFFFF</color>
+    <color name="textPrice">#2E7D32</color>
+    <color name="textPriceAccent">#E65100</color>
+
+    <!-- Functional -->
+    <color name="white">#FFFFFF</color>
+    <color name="dividerColor">#E8ECE8</color>
+    <color name="successGreen">#2E7D32</color>
+    <color name="deliveryBadge">#E8F5E9</color>
+    <color name="freeBadgeText">#2E7D32</color>
+    <color name="quantityBg">#F0F4F0</color>
+    <color name="chipSelected">#2E7D32</color>
+    <color name="chipUnselected">#F0F4F0</color>
+    <color name="chipTextSelected">#FFFFFF</color>
+    <color name="chipTextUnselected">#3E4D3E</color>
+    <color name="shimmerBase">#E0E0E0</color>
+    <color name="shimmerHighlight">#F5F5F5</color>
+    <color name="cartBadge">#FF6F00</color>
+    <color name="addButtonBg">#E8F5E9</color>
+    <color name="addButtonText">#2E7D32</color>
+
+    <!-- Gradient overlays -->
+    <color name="gradientStart">#002E7D32</color>
+    <color name="gradientEnd">#CC2E7D32</color>
+    <color name="successGradientStart">#2E7D32</color>
+    <color name="successGradientEnd">#66BB6A</color>
+
+    <!-- Status bar -->
+    <color name="statusBarColor">#1B5E20</color>
+</resources>

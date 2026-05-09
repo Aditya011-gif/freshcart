@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/spacing_md"
+    android:layout_marginVertical="6dp"
+    app:cardCornerRadius="@dimen/corner_radius_medium"
+    app:cardElevation="1dp"
+    app:cardBackgroundColor="@color/cardBackground"
+    app:strokeWidth="0dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/spacing_md">
+
+        <!-- Emoji with background -->
+        <FrameLayout
+            android:id="@+id/frameEmoji"
+            android:layout_width="@dimen/cart_item_image"
+            android:layout_height="@dimen/cart_item_image"
+            android:background="@drawable/bg_product_image"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:id="@+id/tvItemEmoji"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="🍎"
+                android:textSize="@dimen/emoji_size_small" />
+        </FrameLayout>
+
+        <!-- Item Name -->
+        <TextView
+            android:id="@+id/tvItemName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_md"
+            android:text="Item Name"
+            android:textStyle="bold"
+            android:textSize="@dimen/text_body"
+            android:textColor="@color/textPrimary"
+            android:fontFamily="sans-serif-medium"
+            android:maxLines="1"
+            android:ellipsize="end"
+            app:layout_constraintEnd_toStartOf="@+id/llQuantity"
+            app:layout_constraintStart_toEndOf="@+id/frameEmoji"
+            app:layout_constraintTop_toTopOf="@+id/frameEmoji"
+            app:layout_constraintHorizontal_bias="0" />
+
+        <!-- Price -->
+        <TextView
+            android:id="@+id/tvItemPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_md"
+            android:layout_marginTop="4dp"
+            android:text="₹100"
+            android:textSize="@dimen/text_body"
+            android:textColor="@color/textPrice"
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@+id/frameEmoji"
+            app:layout_constraintTop_toBottomOf="@+id/tvItemName" />
+
+        <!-- Quantity Selector with pill background -->
+        <LinearLayout
+            android:id="@+id/llQuantity"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/bg_quantity_container"
+            android:paddingHorizontal="4dp"
+            android:paddingVertical="4dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageButton
+                android:id="@+id/btnMinus"
+                android:layout_width="@dimen/quantity_button_size"
+                android:layout_height="@dimen/quantity_button_size"
+                android:background="@drawable/ripple_circle"
+                android:src="@drawable/ic_remove"
+                android:scaleType="center"
+                android:contentDescription="Decrease quantity" />
+
+            <TextView
+                android:id="@+id/tvQuantity"
+                android:layout_width="36dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="1"
+                android:textStyle="bold"
+                android:textSize="@dimen/text_body"
+                android:textColor="@color/textPrimary"
+                android:fontFamily="sans-serif-medium" />
+
+            <ImageButton
+                android:id="@+id/btnPlus"
+                android:layout_width="@dimen/quantity_button_size"
+                android:layout_height="@dimen/quantity_button_size"
+                android:background="@drawable/ripple_circle"
+                android:src="@drawable/ic_add"
+                android:scaleType="center"
+                android:contentDescription="Increase quantity" />
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>
